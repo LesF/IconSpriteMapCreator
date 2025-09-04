@@ -1,0 +1,32 @@
+/* Icon names and positioning
+ */
+.icon-applications, .icon-blank, .icon-clinic, .icon-error, .icon-filecabinet, .icon-folderclosed, .icon-folderpatient, .icon-home, .icon-hospital,
+.icon-isbroken, .icon-patientlists, .icon-role, .icon-star, .icon-team, .icon-ward {
+display: inline-block;
+background-image: url('/sitename/Images/Icons/IconPack.png');
+background-repeat: no-repeat;
+width: 16px; /* Or the width of your icons */
+height: 16px; /* Or the height of your icons */
+vertical-align: middle;
+}
+
+.icon-applications { background-position: 0 0; }
+.icon-blank { background-position: -20px 0; }
+.icon-clinic { background-position: -40px 0; }
+.icon-error { background-position: -60px 0; }
+.icon-filecabinet { background-position: -80px 0; }
+.icon-folderclosed { background-position: -100px 0; }
+.icon-folderpatient { background-position: -120px 0; }
+.icon-home { background-position: -140px 0; }
+.icon-hospital { background-position: -160px 0; }
+.icon-isbroken { background-position: -180px 0; }
+.icon-patientlists { background-position: -200px 0; }
+.icon-role { background-position: -220px 0; }
+.icon-star { background-position: -240px 0; }
+.icon-team { background-position: -260px 0; }
+.icon-ward { background-position: -280px 0; }
+
+/* Span inside the tree node link */
+.tree a span {
+    padding-left: 20px; /* Or the width of your icons + a small margin */
+}
