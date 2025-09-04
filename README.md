@@ -1,4 +1,4 @@
-#Icon Sprite Map Creator
+# Icon Sprite Map Creator
 
 - Combine multiple icon images into a single sprite map.
 - Generate the CSS names and offsets for using the icons in HTML.
